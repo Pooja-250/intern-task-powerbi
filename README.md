@@ -19,6 +19,8 @@ Three Power BI dashboards on sales, customer churn and the marketing funnel.
 
 <!-- Task 1 video -->
 
+https://github.com/user-attachments/assets/e7bdcf2d-5e54-44e6-b700-ad06564b0cf2
+
 
 ## Task 2: Customer Retention & Churn Analysis
 **Goal:** Find which customers leave and how to keep them.
@@ -40,6 +42,8 @@ Three Power BI dashboards on sales, customer churn and the marketing funnel.
 **Limitation:** The data has no signup date, so tenure groups are used instead of monthly cohorts.
 
 <!-- Task 2 video -->
+https://github.com/user-attachments/assets/31b33a3d-4fd4-49de-8d51-f7ca1f1e6529
+
 
 ## Task 3: Marketing Funnel & Conversion Analysis
 **Goal:** See how users move from viewing a product to buying it.
@@ -51,3 +55,6 @@ Three Power BI dashboards on sales, customer churn and the marketing funnel.
 - Purchases by category, brand and time
 
 <!-- Task 3 video -->
+
+https://github.com/user-attachments/assets/bea9ce5a-d8e7-49f6-af94-ea9d3c68ce22
+
